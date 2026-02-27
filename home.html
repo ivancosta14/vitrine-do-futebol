@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Home - Vitrine</title>
+<link rel="stylesheet" href="style.css"/>
+<script src="script.js" defer></script>
+</head>
+<body>
+  <header class="top-nav container">
+    <div class="brand"><div class="logo">VF</div><h2>Vitrine do Futebol</h2></div>
+    <nav class="menu-links">
+      <a href="index.html">Início</a>
+      <a href="home.html">Oportunidades</a>
+      <a href="favoritos.html">Favoritos</a>
+      <a href="perfil.html">Perfil</a>
+    </nav>
+    <div id="nav_profile_area"></div>
+  </header>
+
+  <main class="container">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <h2 style="color:var(--laranja);margin:14px 0">Oportunidades</h2>
+      <div>
+        <a class="nav-btn" href="favoritos.html">⭐ Favoritos</a>
+        <a class="nav-btn ghost" href="perfil.html" style="margin-left:8px">👤 Perfil</a>
+      </div>
+    </div>
+
+    <div id="events_list" class="grid"></div>
+  </main>
+
+  <footer>© 2025 Vitrine do Futebol</footer>
+</body>
+</html>

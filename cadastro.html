@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Cadastrar - Vitrine</title>
+<link rel="stylesheet" href="style.css"/>
+<script src="script.js" defer></script>
+</head>
+<body>
+  <header class="top-nav container">
+    <div class="brand"><div class="logo">VF</div><h2>Vitrine do Futebol</h2></div>
+    <nav class="menu-links">
+      <a href="index.html">Início</a>
+      <a href="home.html">Oportunidades</a>
+      <a href="favoritos.html">Favoritos</a>
+      <a href="perfil.html">Perfil</a>
+    </nav>
+    <div id="nav_profile_area"></div>
+  </header>
+
+  <main class="auth-wrap container">
+    <div class="auth-container">
+      <h2>Criar conta</h2>
+      <form id="registerForm">
+        <input id="r_name" class="input" placeholder="Nome completo" required>
+        <input id="r_email" class="input" type="email" placeholder="Email" required>
+        <input id="r_pass" class="input" type="password" placeholder="Senha" required>
+        <div style="display:flex;gap:10px;margin-top:8px">
+          <button class="auth-btn" type="submit" style="flex:1">Cadastrar</button>
+          <a class="nav-btn ghost" href="login.html" style="align-self:center">Já tem conta</a>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer>© 2025 Vitrine do Futebol</footer>
+</body>
+</html>
